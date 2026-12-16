@@ -1,0 +1,6 @@
+Dataset: PhiUSIIL Phishing URL (Website) Dataset
+Source: UCI Machine Learning Repository, dataset 967
+Dataset citation: Prasad, A. & Chandra, S. (2024). PhiUSIIL Phishing URL (Website) [Dataset]. https://doi.org/10.1016/j.cose.2023.103545
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Source page: https://archive.ics.uci.edu/dataset/967/phiusil-phishing-url-dataset
+This file is the original CSV supplied by UCI. It contains 235,795 records; label 0 indicates phishing and label 1 indicates legitimate.

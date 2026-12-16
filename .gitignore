@@ -1,0 +1,9 @@
+# Local/private data and credentials
+*.csv
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

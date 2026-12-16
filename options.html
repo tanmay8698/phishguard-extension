@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PhishGuard settings</title><link rel="stylesheet" href="options.css"></head>
+<body><main><div class="brand">PHISHGUARD</div><h1>Protection settings</h1><p class="intro">Local checks run automatically on pages you visit. Add your organization's hosted reputation service for threat intelligence checks.</p>
+<label for="service">Reputation service URL <span>Optional</span></label><input id="service" type="url" placeholder="https://security.example.com" autocomplete="url"><p class="help">Use an HTTPS endpoint you trust. The checked URL is sent to this service and its threat provider. Leave blank to use local checks only.</p>
+<button id="save">Save settings</button><span id="status" role="status"></span>
+<section><h2>Data and privacy</h2><p>By default, page checks run on this device. Page text is not sent to the reputation service; only the current page URL is sent when you configure a service. The service operator and threat provider may process that URL to return a verdict.</p></section>
+<section><h2>Detection limits</h2><p>A low risk result is not proof that a site is safe. PhishGuard does not inspect downloaded files or replace your browser's built-in security protections.</p></section></main><script src="options.js"></script></body></html>

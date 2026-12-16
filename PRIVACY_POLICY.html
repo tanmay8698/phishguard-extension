@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Privacy policy for the PhishGuard browser extension by Tanmay Akre.">
+  <title>PhishGuard Privacy Policy</title>
+  <style>
+    :root{color-scheme:light;--ink:#172033;--muted:#5b6576;--line:#e3e8f0;--accent:#08784d}
+    *{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{max-width:800px;margin:48px auto;padding:40px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 40px #1b2b460d}
+    h1{font-size:2rem;line-height:1.2;margin:0 0 10px}h2{font-size:1.2rem;margin:30px 0 8px}p,li{color:#343e50}a{color:#1261bd}.meta{color:var(--muted);font-size:.95rem}.notice{padding:14px 16px;border-left:4px solid var(--accent);background:#effaf5;border-radius:6px;color:#264537}
+    @media(max-width:600px){main{margin:0;padding:24px 20px;border-radius:0;border:0}}
+  </style>
+</head>
+<body>
+<main>
+  <h1>PhishGuard Privacy Policy</h1>
+  <p class="meta"><strong>Publisher:</strong> Tanmay Akre<br>
+    <strong>Support and privacy contact:</strong> <a href="mailto:tanmayakre9@gmail.com">tanmayakre9@gmail.com</a><br>
+    <strong>Effective date:</strong> December 17, 2026<br>
+    <strong>PhishGuard-operated reputation service:</strong> None is configured in the distributed build.</p>
+  <p>This policy describes the PhishGuard browser extension. It explains what information is processed, where it is processed, and what changes if a reputation service is configured.</p>
+
+  <h2>Information processed locally</h2>
+  <p>By default, PhishGuard analyzes the current page URL, up to 12,000 characters of visible page text, and up to 100 link destinations locally in your browser. Its trained URL model analyzes the URL string only. Page text and link samples stay on your device. PhishGuard does not read or transmit password values or form entries.</p>
+  <p>The extension stores the optional reputation-service address and a risk result for each open tab in browser-local storage. A tab's result is deleted when that tab closes. The extension does not include user accounts, advertising, or analytics.</p>
+
+  <h2>Optional reputation service</h2>
+  <p>The distributed build has no reputation-service address configured and performs checks locally. If you or the publisher configure a reputation-service URL in extension options, PhishGuard automatically sends the current page URL to that service each time a page is checked. It does not send sampled page text or browsing history to that service.</p>
+  <p>A service operator may send the checked URL to Google Web Risk if that integration is enabled. Google processes the URL to provide a threat verdict under its applicable terms and privacy policy. The service operator and hosting provider may also process the URL, IP address, and connection metadata to deliver and secure the lookup. Their retention and processing are governed by their own policies. Before enabling a hosted service, the publisher should disclose the service operator, server logging, hosting region, and retention.</p>
+
+  <h2>Your choices</h2>
+  <p>Use local-only checks by leaving the service URL blank or removing it in PhishGuard's options. You can restrict PhishGuard's website access in your browser's extension settings. If you configure a hosted service, its operator receives the checked page URL as described above.</p>
+
+  <h2>Sharing and sale</h2>
+  <p>PhishGuard does not sell browsing information. URLs are shared with a third-party service only when a reputation-service URL is configured; that service may share them with Google Web Risk if enabled by its operator.</p>
+
+  <h2>Contact</h2>
+  <p>For privacy questions or requests, contact <a href="mailto:tanmayakre9@gmail.com">tanmayakre9@gmail.com</a>.</p>
+
+</main>
+</body>
+</html>

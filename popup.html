@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PhishGuard</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <main>
+    <header><div class="shield">✓</div><div><h1>PhishGuard</h1><p>Website safety check</p></div></header>
+    <section id="result" class="result pending"><div class="spinner"></div><p>Checking this page…</p></section>
+    <section id="details" hidden>
+      <div class="score-row"><span id="label"></span><strong id="score"></strong></div>
+      <div class="meter"><i id="meter"></i></div>
+      <p class="host" id="host"></p>
+      <h2>What we found</h2><ul id="reasons"></ul>
+      <p class="note" id="source"></p>
+      <p class="note">This check uses local warning signs. A low score does not guarantee a site is safe.</p>
+    </section>
+    <button id="recheck">Check again</button>
+    <footer>Page content is checked locally in your browser.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body></html>
